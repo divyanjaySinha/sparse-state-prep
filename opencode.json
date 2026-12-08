@@ -1,0 +1,36 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "google/gemini-3.5-flash-lite",
+  "permissions": [
+    { "action": "edit", "resource": "*", "effect": "ask" },
+    { "action": "shell", "resource": "*", "effect": "ask" },
+    { "action": "read", "resource": "*.env", "effect": "deny" },
+    { "action": "read", "resource": "*.env.*", "effect": "deny" }
+  ],
+  "watcher": {
+    "ignore": [
+      ".venv/**",
+      "docs/notes/build/**",
+      "**/*.aux",
+      "**/*.bbl",
+      "**/*.bcf",
+      "**/*.blg",
+      "**/*.fdb_latexmk",
+      "**/*.fls",
+      "**/*.ilg",
+      "**/*.ind",
+      "**/*.idx",
+      "**/*.lof",
+      "**/*.log",
+      "**/*.lot",
+      "**/*.nav",
+      "**/*.out",
+      "**/*.run.xml",
+      "**/*.snm",
+      "**/*.synctex.gz",
+      "**/*.toc",
+      "**/*.vrb",
+      "**/*.xdv"
+    ]
+  }
+}
